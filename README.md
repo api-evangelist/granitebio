@@ -1,4 +1,4 @@
-# Granitebio
+# Granite Bio AG
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Granite Bio AG is a biotechnology company based in Basel, Switzerland, focused on developing therapeutic antibodies targeting inflammation, autoimmunity and fibrosis. The team combines expertise in immunology and drug development to create first‑in‑class treatments, backed by leading venture investors such as Versant Ventures, Novartis Venture Fund, Forbion and Sanofi Ventures. Their mission is to improve patients’ lives through innovative, transformative therapies.
+Granite Bio AG is a biotechnology company based in Basel, Switzerland, developing first‑in‑class therapeutic antibodies targeting inflammation, autoimmunity and fibrosis. The company focuses on innovative antibody platforms, with pipelines including Minokitug and GRT‑002, and is backed by leading venture firms such as Versant Ventures, Novartis Venture Fund, Forbion and Sanofi Ventures. Granite Bio aims to transform treatment of chronic inflammatory diseases through novel biologics.
 
-**Areas:** Company · Biotechnology · Therapeutics · Antibodies · Inflammation
+**Areas:** Biotechnology · Therapeutic Antibodies · Inflammatory Disease · Autoimmune Disease · Fibrosis · Venture‑Backed
 
-## Granitebio on APIs.io
+## Granite Bio AG on APIs.io
 
-Everything profiled for Granitebio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/granitebio/](https://apis.io/providers/granitebio/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Granite Bio API](https://apis.io/apis/granitebio/granite-bio-api/) — API documentation not publicly available; site renders JavaScript shell without machine-readable specs.
+Everything profiled for Granite Bio AG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/granitebio/](https://apis.io/providers/granitebio/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -84,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Granitebio Domain Security](https://apis.io/security/granitebio/granitebio-domain-security/)
+- [Granite Bio AG Domain Security](https://apis.io/security/granitebio/granitebio-domain-security/)
 
 ## Where to find this API
 
@@ -96,11 +92,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.5** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 5.6** — minimal · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.9 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
@@ -146,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Granitebio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Granite Bio AG: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
